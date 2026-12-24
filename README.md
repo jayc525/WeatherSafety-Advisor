@@ -1,3 +1,4 @@
+[![CI](https://github.com/jayc525/WeatherSafety-Advisor/actions/workflows/ci.yml/badge.svg)](https://github.com/jayc525/WeatherSafety-Advisor/actions/workflows/ci.yml)
 # Weather Advisory Support Bot
 
 ## What I built
